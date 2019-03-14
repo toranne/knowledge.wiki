@@ -4,4 +4,5 @@ Not 検索
 ^Mを入力する方法
 　『Ctrl+V』『Ctrl+M』
 
-:%!xxd 
+バイナリ編集
+　:%!xxd 
