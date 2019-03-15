@@ -8,3 +8,9 @@ sqlcmd -U "sa" -P "password" -S "localhost" -d db_name -i script.sql -o script.l
     SELECT * FROM [XXXXXXXXXXXX].[dbo].[YYYYYYYYY] WITH(updlock,NOWAIT)
     WAITFOR DELAY '00:00:45'  --任意の時間スリープ。
   COMMIT TRAN
+
+ALTER TABLE YYYYYYYYY WITH NOCHECK ADD CONSTRAINT yyyyyyyy(name) CHECK(zzzzz != 3)
+
+ALTER TABLE T_CloseControl_Close WITH NOCHECK ADD CONSTRAINT test_Constraint CHECK(EmployeeCode != 1234565)
+
+ALTER TABLE XXXXXXXXXXXX dbo].[YYYYYYYYY] DROP CONSTRAINT yyyyyyyy(name) 
