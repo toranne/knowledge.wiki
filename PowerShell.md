@@ -1,0 +1,1 @@
+Get-Content -path \\xxx\yyy\zzz.log -Tail 0 -Wait | Select-String "???" | Select-String "199.139|198.255|199.93|199.129"
