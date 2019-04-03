@@ -1,5 +1,5 @@
 インポート
-bcp [DB_AS_AGGREGATE].[dbo].[M_SGInfo] in E:\Query\M_SGInfo.txt -c -S AGSV-SUZUKIAK -U njk -P njk
+bcp [DB_AS_xxxx].[dbo].[yyyy] in E:\????.txt -c -S servername -U username -P password
 
 サンプル db_nameに接続し、script.sqlを実行し、処理結果をscript.logファイルに出力する。
 
