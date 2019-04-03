@@ -1,3 +1,6 @@
+インポート
+bcp [DB_AS_AGGREGATE].[dbo].[M_SGInfo] in E:\Query\M_SGInfo.txt -c -S AGSV-SUZUKIAK -U njk -P njk
+
 サンプル db_nameに接続し、script.sqlを実行し、処理結果をscript.logファイルに出力する。
 
 sqlcmd -U "sa" -P "password" -S "localhost" -d db_name -i script.sql -o script.log
